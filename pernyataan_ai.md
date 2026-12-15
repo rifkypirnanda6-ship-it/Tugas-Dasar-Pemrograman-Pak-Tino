@@ -5,7 +5,7 @@
 | Bagian A — kode | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Kode awal `simpan_pinjam.py` sudah dibuat terlebih dahulu oleh anggota kelompok; penyesuaian dilakukan pada perataan kolom tabel angsuran dan kondisi `sisa < 1`. |
 | Bagian B — kode | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Memeriksa penamaan 5 fungsi, bobot nilai (30/30/40), pembulatan `round(akhir, 2)`, serta penyesuaian data mahasiswa anggota kelompok. |
 | Bagian C — kode | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Memeriksa struktur dictionary barang, penggunaan `set`, pohon kategori `nama`/`bagian` (Modul 9 §C.6), kasus dasar `if` eksplisit, dan `uji_fungsi.py`. |
-| Laporan | Tidak | - | - | Disusun secara mandiri oleh kelompok (tangkapan layar pengujian program dan penjelasan pemilihan dictionary). |
+| Laporan | Ya | Antigravity (Gemini) | Lihat Prompt 3 & Prompt 4 di bawah tabel (Rifky Pirnanda) | Menyusun draf 3 bab dan paragraf penjelasan dictionary; kelompok menambahkan tangkapan layar eksekusi program secara langsung, memverifikasi isi, dan mengekspor ke PDF. |
 
 ---
 
@@ -21,8 +21,14 @@
 > 3. sesuaikan dengan nomer 2
 > 4. kami belum punya tolong bantu carikan ya
 
+### Prompt 3 — Rifky Pirnanda (mewakili kelompok)
+> okee sekarang udah berhasil nih untuk langkah paling pertama yang kamu anjurkan, btw inni secara harifiah tugas kami udah selesai ya sejauh ini?
+
+### Prompt 4 — Rifky Pirnanda (mewakili kelompok)
+> buatkan overall nya sekarang, apakah kamu bisa?
+
 ---
 
 ## Perkiraan Kontribusi AI
 
-Perkiraan kontribusi AI terhadap hasil akhir tugas kelompok: **65%** (meliputi penyusunan struktur kode Bagian B, Bagian C, `uji_fungsi.py`, perapian tabel Bagian A, serta alur commit Git bertahap; sementara kode awal Bagian A, seluruh pengecekan, responsi/pemahaman tiap baris kode, tangkapan layar, dan laporan akhir dikerjakan oleh kelompok).
+Perkiraan kontribusi AI terhadap hasil akhir tugas kelompok: **70%** (meliputi penyusunan struktur kode Bagian B, Bagian C, `uji_fungsi.py`, perapian tabel Bagian A, draf laporan 3 bab, serta alur commit Git bertahap; sementara kode awal Bagian A, seluruh tangkapan layar pengujian, pengecekan akhir, responsi/pemahaman tiap baris kode, dan finalisasi PDF dikerjakan oleh kelompok).
