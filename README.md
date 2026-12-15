@@ -1,6 +1,6 @@
-# Tugas Praktikum STI103 Dasar Pemrograman
+# Tugas Dasar Pemrograman
 
-Repositori kelompok untuk tugas praktikum **Struktur Kontrol, Fungsi, dan Dictionary** (Dosen: Bapak Agustinohalim).
+Tugas Dasar Pemrograman Bapak Agustinohalim — Tugas Praktikum **STI103 Dasar Pemrograman: Struktur Kontrol, Fungsi, dan Dictionary**.
 
 ## Anggota Kelompok & Pembagian Kerja
 
