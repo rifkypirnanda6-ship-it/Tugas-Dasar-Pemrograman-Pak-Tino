@@ -55,3 +55,44 @@ def tertinggi(data):
             nama_tertinggi = baris[0]
             nilai_tertinggi = nilai_sekarang
     return nama_tertinggi, nilai_tertinggi
+
+
+def tampilkan_laporan(data):
+    """Menampilkan laporan nilai kelas lengkap beserta rata-rata dan nilai tertinggi."""
+    print("==========================================================================")
+    print("                      LAPORAN NILAI MAHASISWA")
+    print("==========================================================================")
+    print(
+        f"{'Nama':<20} | "
+        f"{'Tugas':>6} | "
+        f"{'UTS':>6} | "
+        f"{'UAS':>6} | "
+        f"{'Akhir':>7} | "
+        f"{'Huruf':^5}"
+    )
+    print("-" * 74)
+
+    for baris in data:
+        nama = baris[0]
+        tugas, uts, uas = baris[1], baris[2], baris[3]
+        akhir = hitung_akhir(baris[1:])
+        huruf = tentukan_huruf(akhir)
+        print(
+            f"{nama:<20} | "
+            f"{tugas:6.2f} | "
+            f"{uts:6.2f} | "
+            f"{uas:6.2f} | "
+            f"{akhir:7.2f} | "
+            f"{huruf:^5}"
+        )
+
+    print("-" * 74)
+    rata = rata_kelas(data)
+    nama_max, nilai_max = tertinggi(data)
+    print(f"Rata-rata Kelas : {rata:.2f}")
+    print(f"Nilai Tertinggi : {nama_max} ({nilai_max:.2f})")
+    print("==========================================================================")
+
+
+if __name__ == "__main__":
+    tampilkan_laporan(kelas)
