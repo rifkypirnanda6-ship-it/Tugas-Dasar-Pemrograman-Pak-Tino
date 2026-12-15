@@ -49,26 +49,37 @@ total_bunga = bunga * angsuran
 
 # 5. MENAMPILKAN TABEL ANGSURAN
 
-print("\n==============================================")
-print("             TABEL ANGSURAN")
-print("==============================================")
+print("\n===============================================================================")
+print("                             TABEL ANGSURAN")
+print("===============================================================================")
 
-print("Bulan | Angsuran Pokok | Bunga | Total Bayar | Sisa Pinjaman")
-print("--------------------------------------------------------------")
+print(
+    f"{'Bulan':>5} | "
+    f"{'Angsuran Pokok':>15} | "
+    f"{'Bunga':>13} | "
+    f"{'Total Bayar':>15} | "
+    f"{'Sisa Pinjaman':>16}"
+)
+print("-" * 79)
 
 for bulan in range(1, angsuran + 1):
 
     sisa = sisa - pokok
 
-    if abs(sisa) < 1:
+    if sisa < 1:
         sisa = 0
+
+    str_pokok = f"Rp{pokok:,.2f}"
+    str_bunga = f"Rp{bunga:,.2f}"
+    str_total = f"Rp{total_bayar:,.2f}"
+    str_sisa = f"Rp{sisa:,.2f}"
 
     print(
         f"{bulan:5} | "
-        f"Rp{pokok:,.2f} | "
-        f"Rp{bunga:,.2f} | "
-        f"Rp{total_bayar:,.2f} | "
-        f"Rp{sisa:,.2f}"
+        f"{str_pokok:>15} | "
+        f"{str_bunga:>13} | "
+        f"{str_total:>15} | "
+        f"{str_sisa:>16}"
     )
 
 
